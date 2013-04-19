@@ -1,5 +1,5 @@
 To see any data or code changes you will need to deploy the site
-
+1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator.
 1. Navigate to the AIP Admin tool landing page
 1. Click on the "Deploy site" button.  
 1. You will be asked for a password.  This is the same as the password used to log into the admin tool
