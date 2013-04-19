@@ -1,6 +1,6 @@
 You can load new data sources into the AIP via the admin client
 
-## Selecting the iati file
+## Selecting the iati source file
 1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator.
 1. On the left you will see "Activity Source" under the Administration section.  
 1. Click "Activity Source" and you will be brought to the Activity Source screen which will allow you to select the different activity files.
@@ -14,7 +14,7 @@ To see the new sources in the aip you will need to load the data and deploy the 
 1. Navigate to the AIP Admin tool landing page
 1. Click on the "Load iati data" button
 1. You will be asked for a password.  This is the same as the password used to log into the admin tool
-1. The admin tool may not be responsive for a period of time.  Keep refreshing the screen periodically until you see the top entry in the deployment logs as "". This could take 30 - 40 minutes
+1. The admin tool may not be responsive for a period of time.  Keep refreshing the screen periodically until you see the top entry in the deployment logs (bottom part of the admin screen) as "Loading process completed". This could take 30 - 40 minutes
 1. [Deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site).
 
 ## FAQ
