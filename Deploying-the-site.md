@@ -7,4 +7,4 @@ To see any data or code changes you will need to deploy the site
 
 ## FAQ
 ### The site is deployed but I can't see my changes
-Do a refresh of the page on the site. If your changes are still not appearing check that middleman is building correctly by running the "bundle exec middleman build" command on your local environment. If there are errors, correct these.  Once merged into master deploy the site again.  
+Do a refresh of the page on the site. If your changes are still not appearing, check that middleman is building correctly by running the "bundle exec middleman build" command on your local environment. If there are errors, correct these.  Once merged into master deploy the site again.  
