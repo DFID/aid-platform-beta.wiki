@@ -1,9 +1,9 @@
 Welcome to the aid-platform-beta wiki!
 
 # Admin Tool
+- [Managing the top 5s](https://github.com/DFID/aid-platform-beta/wiki/Managing-the-top-5s)
 - [Loading new iati data sources](https://github.com/DFID/aid-platform-beta/wiki/Loading-new-data-sources)
 - [Deploying the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site)
-- [Managing the top 5s](https://github.com/DFID/aid-platform-beta/wiki/Managing-the-top-5s)
 
 # Jenkins
 - [FAQ's](https://github.com/DFID/aid-platform-beta/wiki/Jenkins-FAQ)
