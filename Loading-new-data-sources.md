@@ -18,7 +18,7 @@ To see the new sources in the aip you will need to load the data and deploy the 
 1. [Deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site).
 
 ## FAQ
-### I can't see the iata activity file i'm looking for
+### I can't see the iati activity file i'm looking for
 Click on the "Refresh Sources" button at the top of the activity screen. If the activity file you are looking for is still not there it may be within another organisational source
 ### What happens if the site is deployed whilst loading data.  
 The site may deploy correctly, however there is a chance that all the data may not all be available.  It is advised that you deploy the site again once the load has completed to ensure all the data is available.
