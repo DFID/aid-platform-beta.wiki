@@ -16,11 +16,13 @@ To see the new sources in the aip you will need to load the data and deploy the 
 1. You will be asked for a password.  This is the same as the password used to log into the admin tool
 1. The admin tool may not be responsive for a period of time.  Keep refreshing the screen periodically until you see the top entry in the deployment logs as "". This could take 30 - 40 minutes
 1. Click on the Deploy site button.  
+1. You will be asked for a password.  This is the same as the password used to log into the admin tool
+1. The deploy can take 30 - 40 minutes.  You can check on the status of the deploy via Jenkins
 
 ## FAQ
 ### I can't see the iata activity file i'm looking for
 Click on the "Refresh Sources" button at the top of the activity screen. If the activity file you are looking for is still not there it may be within another organisational source
 ### Can I push to master when deploying the site
-If this happens the deploy will be cancelled.  Wait until the build is complete and deploy the site again.  You can check the status of the build within Jenkins
+If this happens the deploy will be cancelled.  Wait until the build is complete and deploy the site again.  You can check the status of the build via Jenkins
 ### What happens if the site is deployed whilst loading data.  
 The site may deploy correctly, however there is a chance that all the data may not all be available.  It is advised that you deploy the site again once the load has completed to ensure all the data is available.
