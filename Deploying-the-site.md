@@ -6,3 +6,5 @@ To see any data or code changes you will need to deploy the site
 1. The deploy can take 30 - 40 minutes.  You can check on the status of the deploy via Jenkins
 
 ## FAQ
+### The site is deployed but I can't see my changes
+Do a refresh of the page on the site. If your changes are still not appearing check that middleman is building correctly by running the "bundle exec middleman build" command on your local environment. If there are errors, correct these.  Once merged into master deploy the site again.  
