@@ -23,4 +23,4 @@ Click on the "Refresh Sources" button at the top of the activity screen. If the 
 ### Can I push to master when deploying the site
 If this happens the deploy will be cancelled.  Wait until the build is complete and deploy the site again.  You can check the status of the build within Jenkins
 ### What happens if the site is deployed whilst loading data.  
-The site may deploy correctly, however there is a chance that the data may not all be there.  It is advised that you deploy the site again once the load has completed to ensure all the data is available.
+The site may deploy correctly, however there is a chance that all the data may not all be available.  It is advised that you deploy the site again once the load has completed to ensure all the data is available.
