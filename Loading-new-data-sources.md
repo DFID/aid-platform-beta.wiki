@@ -19,8 +19,7 @@ To see the new sources in the aip you will need to load the data and deploy the 
 
 ## FAQ
 ### I can't see the iata activity file i'm looking for
-1. Click on the "Refresh Sources" button at the top of the activity screen
-1. The activity file you are looking for may be within another organisational source
+Click on the "Refresh Sources" button at the top of the activity screen. If the activity file you are looking for is still not there it may be within another organisational source
 ### Can I push to master when deploying the site
 If this happens the deploy will be cancelled.  Wait until the build is complete and deploy the site again.  You can check the status of the build within Jenkins
 ### What happens if the site is deployed whilst loading data.  
