@@ -15,9 +15,7 @@ To see the new sources in the aip you will need to load the data and deploy the 
 1. Click on the "Load iati data" button
 1. You will be asked for a password.  This is the same as the password used to log into the admin tool
 1. The admin tool may not be responsive for a period of time.  Keep refreshing the screen periodically until you see the top entry in the deployment logs as "". This could take 30 - 40 minutes
-1. Click on the "Deploy site" button.  
-1. You will be asked for a password.  This is the same as the password used to log into the admin tool
-1. The deploy can take 30 - 40 minutes.  You can check on the status of the deploy via Jenkins
+1. [Deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site)
 
 ## FAQ
 ### I can't see the iata activity file i'm looking for
