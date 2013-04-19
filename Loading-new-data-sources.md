@@ -15,7 +15,7 @@ To see the new sources in the aip you will need to load the data and deploy the 
 1. Click on the deploy
 
 # FAQ
-## I can't see the iata activity file i'm looking for. 
+## I can't see the iata activity file i'm looking for
 1. Click on the "Refresh Sources" button at the top of the activity screen
 1. The activity file you are looking for may be within another organisational source. 
 
