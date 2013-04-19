@@ -1,4 +1,4 @@
-You can load new data sources into the AIP via the Admin
+You can load new data sources into the AIP via the admin client
 
 ## Selecting the iati file
 1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator.
@@ -11,11 +11,17 @@ You can load new data sources into the AIP via the Admin
 ## Loading and deploying
 To see the new sources in the aip you will need to load the data and deploy the site
 
-1. Navigate the AIP Admin tool landing page
-1. Click on the deploy
+1. Navigate to the AIP Admin tool landing page
+1. Click on the "Load iati data" button
+1. You will be asked for a password.  This is the same as the password used to log into the admin tool
+1. The admin tool may not be responsive for a period of time.  Keep refreshing the screen periodically until you see the top entry in the deployment logs as "". This could take 30 - 40 minutes
+1. Click on the Deploy site button.  
 
 ## FAQ
 ### I can't see the iata activity file i'm looking for
 1. Click on the "Refresh Sources" button at the top of the activity screen
-1. The activity file you are looking for may be within another organisational source. 
-
+1. The activity file you are looking for may be within another organisational source
+### Can I push to master when deploying the site
+If this happens the deploy will be cancelled.  Wait until the build is complete and deploy the site again.  You can check the status of the build within Jenkins
+### What happens if the site is deployed whilst loading data.  
+The site may deploy correctly, however there is a chance that the data may not all be there.  It is advised that you deploy the site again once the load has completed to ensure all the data is available.
