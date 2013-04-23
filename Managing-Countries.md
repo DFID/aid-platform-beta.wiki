@@ -16,6 +16,15 @@ So you suddenly have a new country which is about to receive funding or has just
 1. Place the image in github.  The Flags images can be found under prototyping/source/images/flags
 
 ## Updating a countries information
+1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator
+1. Click the "Countries" icon within the Administration section
+1. You will see a screen with a full list of countries. Locate your country and click 'Edit'
+1. Update the details and click 'Save'
+
+## Deleting a country
+1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator
+1. Click the "Countries" icon within the Administration section
+1. You will see a screen with a full list of countries. Locate your country and click 'Delete'
 
 ## Deploy the site
 After you have added or updated any country information, including their flags, you need to [deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site) in order to see the changes
