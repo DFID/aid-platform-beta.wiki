@@ -1,3 +1,5 @@
+Each country which receives aid from the UK tax payer has some information and general stats
+
 ## Adding a new country
 So you suddenly have a new country which is about to receive funding or has just received funding. 
 
