@@ -8,7 +8,6 @@ Each country which receives aid from the UK tax payer has some information and g
 1. A flag will also need to be added
 
 ## Adding/Updating a new flag
-You will need to add a flag when you add a new country.  The flag is displayed to the left of the AIP
 1. Ensure the image you have is a .png and scaled to 32x32
 1. name the image with the two character ISO country code
 1. Place the image in github.  The Flags images can be found under prototyping/source/images/flags
