@@ -27,4 +27,6 @@ So you suddenly have a new country which is about to receive funding or has just
 1. You will see a screen with a full list of countries. Locate your country and click 'Delete'
 
 ## Deploy the site
-After you have added or updated any country information, including their flags, you need to [deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site) in order to see the changes
+After you have added or updated any country information, including their flags, you need to [deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site) in order to see the changes.
+
+You should also deploy the site if you have deleted a country
