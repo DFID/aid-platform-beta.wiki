@@ -1,4 +1,4 @@
-Each country which receives aid from the UK tax payer has some information and general stats
+Each country which receives aid from the UK tax payer has some information and general stats. This information appears on the countries summary page. And can be updated via the admin tool of the AIP.
 
 ## Adding a new country
 So you suddenly have a new country which is about to receive funding or has just received funding. 
@@ -10,10 +10,12 @@ So you suddenly have a new country which is about to receive funding or has just
 1. Complete the details and click 'Save'
 1. A flag will also need to be added
 
-## Adding a new flag
+## Adding/Updating a new flag
 1. Ensure the image you have is a .png and scaled to 32x32
 1. name the image with the two character ISO country code
 1. Place the image in github.  The Flags images can be found under prototyping/source/images/flags
+
+## Updating a countries information
 
 ## Deploy the site
 After you have added or updated any country information, including their flags, you need to [deploy the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site) in order to see the changes
