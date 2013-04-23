@@ -15,7 +15,7 @@ So you suddenly have a new country which is about to receive funding or has just
 1. name the image with the two character ISO country code
 1. Place the image in github.  The Flags images can be found under prototyping/source/images/flags
 
-## Updating a countries information
+## Updating ocuntry information
 1. Log into the AIP Admin tool. The url, username and password will be provided to you by the AIP administrator
 1. Click the "Countries" icon within the Administration section
 1. You will see a screen with a full list of countries. Locate your country and click 'Edit'
