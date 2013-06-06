@@ -25,6 +25,10 @@ First things first we need to get the base OS into a good shape for doing our st
     # install baseline tools
     sudo apt-get -y install curl build-essential openssl libssl-dev git-core unzip openjdk-6-jdk zlib1g-dev libopenssl-ruby1.9.1 libruby1.9.1 libreadline-dev libsqlite3-0 libsqlite3-dev python-software-properties git apache2 libapache2-mod-proxy-html
      
+### Install Mongo
+
+Adds the 10-gen mongo apt catalog and installs mongodb. Also locks the version.
+
     # install mongodb
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
     echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/10gen.list
