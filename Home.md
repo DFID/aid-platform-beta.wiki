@@ -2,7 +2,7 @@ Welcome to the aid-platform-beta wiki!
 
 # Development
 
-- [Setting up an Environment](Environment)
+- [Setting up an Environment](Setting-up-a-Development-Environment)
 
 # Admin Tool
 - [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
