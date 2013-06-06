@@ -14,6 +14,8 @@ The libraries/tools that need installed on top (or alongside) of these runtimes 
 
 ## Setting up a new environment
 
+### Apt-Get Setup
+
 First things first we need to get the base OS into a good shape for doing our stuff.  This means updating `apt-get` and adding new repositories
 
     # update apt-get catalog
