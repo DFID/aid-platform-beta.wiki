@@ -72,15 +72,27 @@ Adds the 10-gen mongo apt catalog and installs mongodb. Also locks the version.
 
 Now we have the baseline set of tools and technologies installed we need to actually get the application setup
 
+### Clone
+
+This uses `https` and at the time of writing is a private repo.  This means you will be asked for a username and password for Github.  Preferably you could change this and use the [public key approach](https://help.github.com/articles/generating-ssh-keys)
+
     # grab the source - you WILL be asked for a valid github username and password
     cd
     git clone https://github.com/DFID/aid-platform-beta.git
      
+### Create Application Folders
+
+The solution uses a number of folders for storing data and logs so we create these
+
     # make directories for app assets
     mkdir ~/logs/
     mkdir ~/data/
     mkdir ~/www
      
+### Set Up Apache __Optional__
+
+Apache sits in front of our stuff when running and this sets it up
+
     # setup apache2
     sudo rm -rf /var/www
     sudo ln -s ~/www /var/www
@@ -95,10 +107,17 @@ Now we have the baseline set of tools and technologies installed we need to actu
     sudo cp -fr ~/aid-platform-beta/conf/users /usr/local/etc/httpd/
     sudo apache2ctl -k restart
      
+### Run Tilestream __Optional__
+
+Currently the TileStream server resides on another box and is hard coded into the script tags of the site so when this changes you can use this scriptlet to run TileStream against the `dfid.mbtiles` file
+
     # run tilestream with maps folder
-    ~/tilestream/index.js start --tiles=/home/vagrant/aid-platform-beta/src/tilestream/ >> ~/logs/tilestream.log 2>&1 &
+    ~/tilestream/index.js start --tiles=/home/<USERNAME>/aid-platform-beta/src/tilestream/ >> ~/logs/tilestream.log 2>&1 &
      
-    # this should not really be here, should be added somewhere else
+### Setup Environment Variables
+
+The application requires a number of system variables to tell it where to store data and deploy the site (optional).  We set that up here.
+
     sudo cat >> ~/.bashrc <<DELIM
     export DFID_DATA_PATH=~/data/iati-xml
     export DFID_ELASTICSEARCH_PATH=~/data/elasticsearch
@@ -106,6 +125,10 @@ Now we have the baseline set of tools and technologies installed we need to actu
     DELIM
     source ~/.bashrc
      
+### Migrate Alpha Data and Scrape World Bank API
+
+The alpha accumulated a lot of "reference" data that is useful.  The `migrator` runs and seeds the Mongo database with this data.  It also scrapes the world bank API for initial Population, Income Level and Life Expectancy data.
+
     # run the migrator to get initial cms data into mongo
     cd ~/aid-platform-beta/src/migrator
     ./sbt run
@@ -115,6 +138,23 @@ Now we have the baseline set of tools and technologies installed we need to actu
     bundle install
     bundle exec ruby api.rb
      
+### Run the App
+
+To run the admin app (data loads etc) we can do this.
+
     # run the site
-    # cd ~/aid-platform-beta/src/platform
-    # ./sbt start
+    cd ~/aid-platform-beta/src/platform
+    ./sbt start
+
+### Generate the site
+
+To generate the site after data loads etc. run this (Deploy Site button in the admin site will not do anything in Dev mode - you need to run the commands below)
+
+    # run the site
+    cd ~/aid-platform-beta/src/platform/site
+    bundle exec middleman build
+
+If you just want to run the site in dev mode (no static generation - dynamic generation of pages for dev purposes) you can use
+
+    bundle exec middleman
+
