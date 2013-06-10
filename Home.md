@@ -4,6 +4,7 @@ Welcome to the aid-platform-beta wiki!
 
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment)
 - [Useful Queries](wiki/Useful-Queries) - Code Snippets that you can run when diagnosing issue with the system or during development of new features
+- [Learning Resources](wiki/Learning)
 
 # Admin Tool
 - [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
