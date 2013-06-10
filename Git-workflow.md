@@ -1,0 +1,1 @@
+![Simple Git Workflow](http://image.slidesharecdn.com/gameplanapp-simple-daily-git-workflow1-120403121618-phpapp01/95/slide-1-728.jpg?1333473417)
