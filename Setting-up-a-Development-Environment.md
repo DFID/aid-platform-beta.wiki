@@ -152,6 +152,7 @@ To generate the site after data loads etc. run this (Deploy Site button in the a
 
     # run the site
     cd ~/aid-platform-beta/src/platform/site
+    bundle install
     bundle exec middleman build
 
 If you just want to run the site in dev mode (no static generation - dynamic generation of pages for dev purposes) you can use
