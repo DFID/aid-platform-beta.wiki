@@ -1,11 +1,12 @@
-# Development
+### Development
 
+- [Overview](wiki/Solution-Overview) - Architecture and what not
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
 - [Useful Queries](wiki/Useful-Queries) - Code Snippets that you can run when diagnosing issue with the system or during development of new features
 - [Learning Resources](wiki/Learning)
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow
 
-# Admin Tool
+### Admin Tool
 - [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
 - [Managing countries](https://github.com/DFID/aid-platform-beta/wiki/Managing-Countries)
 - [Managing the top 5s](https://github.com/DFID/aid-platform-beta/wiki/Managing-the-top-5s)
