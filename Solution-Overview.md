@@ -17,6 +17,10 @@ There is an ongoing process of architectural refactoring to reduce this debt and
 
 ![To Be](http://farm4.staticflickr.com/3799/9262283434_bd6281c8f8_c.jpg)
 
+Or from a slightly different point of view,
+
+![To Be](http://farm8.staticflickr.com/7371/9260441601_20f62c68ae_c.jpg)
+
 ## Data Flow
 
 The admin site is the main control point for the system.  This set of steps covers what needs done on a new/fresh machine.
