@@ -138,6 +138,16 @@ The alpha accumulated a lot of "reference" data that is useful.  The `migrator` 
     bundle install
     bundle exec ruby api.rb
      
+### Create Admin User
+
+You need to create a admin user so you can log in
+
+    cd ~/aid-platform-beta/scripts
+    ./bcrypt WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE
+    ./createuser dfidadmin 'WHATEVER_BCRYPT_SPAT_OUT'
+    
+Make sure to use the single quotes in the last command to avoid token replacement
+
 ### Run the App
 
 To run the admin app (data loads etc) we can do this.
