@@ -28,3 +28,13 @@ The admin site is the main control point for the system.  This set of steps cove
 - Select "Load Data".  This downloads, validates and loads selected Org/Activity sources into Neo4J/Mongo, indexes the data for search purposes and exposes the new data via the APi
 - After the data is fully loaded the user can select to "Deploy the Site" - this process takes data aggregated into Mongo and builds the static site.
 - Once the site is generated it is committed to the `aid-platform-site` repo and eventually Jenkins will trigger an update - and deploy the site into the root of Apache.
+
+Some basic data flow visualisations
+
+### As Is Flow
+
+![As Is](http://farm4.staticflickr.com/3815/9262710324_17e8bd4a94_c.jpg)
+
+### To Be Flow
+
+![To Be](http://farm8.staticflickr.com/7307/9262711004_d57ac19080_c.jpg)
