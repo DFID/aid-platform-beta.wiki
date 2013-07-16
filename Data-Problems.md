@@ -10,9 +10,9 @@
   - __No__: Currently the file must be valid to be accepted into our pipeline.  Ask John Adams to annoy someone in IATI or publishers
 - Is the file correctly mapped into the Neo4J instance.  You can run the neo4j web admin app on a dev machine and check if the data is in there (e.g. search for some of the activity data contatined in the file is a good way)
 
-    START n=node:entities(type="activity")
-    WHERE n.`iati-identifier` = '<AN_IATI_IDENTIFIER_FROM_THE_FILE>'
-    RETURN n
+        START n=node:entities(type="activity")
+        WHERE n.`iati-identifier` = '<AN_IATI_IDENTIFIER_FROM_THE_FILE>'
+        RETURN n
 
   - __No__: Seriously go back and check the questions above cause thats weird.  Alternatively ensure the logs aren't complaining about something
 - Is the data _aggregated_ into Mongo as expected? DFID project data goes into `projects` collection, other UK org projects go into `other-org-projects` and partner projects go into `partner-projects`.  
