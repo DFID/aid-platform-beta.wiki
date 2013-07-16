@@ -6,6 +6,10 @@
 - [Learning Resources](wiki/Learning)
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
 
+### HALP!
+
+- [Data Problems](wiki/Data-Problems) - what happens when you don't see the data you expect?
+
 ### Admin Tool
 - [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
 - [Managing countries](https://github.com/DFID/aid-platform-beta/wiki/Managing-Countries)
