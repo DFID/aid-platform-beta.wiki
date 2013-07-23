@@ -44,18 +44,17 @@ Some basic data flow visualisations
 ![To Be](http://farm8.staticflickr.com/7307/9262711004_d57ac19080_c.jpg)
 
 
-### Notes from walkthrough
+## Architecture layers
 Three key layers to the architecture.
 
-#### Synchroniser
-_Purpose:_ Pulls data from the IATI Registry into the BaseX data store and into Elastic Search. Runs every 2 hours, and can be forced in an emergency. 
+### Synchroniser `research/pipeline/synchroniser`
+**Purpose:** Pulls data from the IATI Registry into the BaseX data store and into Elastic Search. Runs every 2 hours, and can be forced in an emergency. 
 Files with symbols: - = no change x = deleted, green tick updated. 
 Uses akka to enable multi-threading, site view also provides metrics.
 
-Source in `synchroniser/src/main/scala/uk/gov/dfid`
 
-#### API
-_Purpose:_ Abstracts the data from the BaseX data store into a standard set of data structures for use by the Site.
+### API `research/pipeline/api`
+**Purpose:** Abstracts the data from the BaseX data store into a standard set of data structures for use by the Site.
 Launch using `play run` in `api/`
 
 `routes` file defines the API routes.
@@ -64,8 +63,10 @@ Launch using `play run` in `api/`
 - Application. Individual activities available through the aPI.
 - ConfigApi. Calls the config files (converted from mongoDB config files).
 
-#### Site
-*Purpose:* Displays the data to the end user in Country, Project and other templated data.
+### Site `research/pipeline/site`
+**Purpose:** Displays the data to the end user in Country, Project and other templated data.
+
+Key changes from previous architecture are in `config.rb` which is used to generate the site by Middleman. This calls the templates and passes through data from the API.
  
 
 
