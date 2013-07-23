@@ -25,7 +25,7 @@ Or from a slightly different point of view,
 
 The admin site is the main control point for the system.  This set of steps covers what needs done on a new/fresh machine.
 
-- Admin user logs into the 
+- Admin user logs into the admin functionality
 - User selects Organisation sources by first loading them (Refresh Sources) and then selecting them and hitting save
 - User does the same for activity sources
 - User updates the CMS content (country/region names etc.) - this data will already be seeded from the migration step of the install but there may be extra changes if the user desires.
@@ -42,3 +42,30 @@ Some basic data flow visualisations
 ### To Be Flow
 
 ![To Be](http://farm8.staticflickr.com/7307/9262711004_d57ac19080_c.jpg)
+
+
+### Notes from walkthrough
+Three key layers to the architecture.
+
+#### Synchroniser
+_Purpose:_ Pulls data from the IATI Registry into the BaseX data store and into Elastic Search. Runs every 2 hours, and can be forced in an emergency. 
+Files with symbols: - = no change x = deleted, green tick updated. 
+Uses akka to enable multi-threading, site view also provides metrics.
+
+Source in `synchroniser/src/main/scala/uk/gov/dfid`
+
+#### API
+_Purpose:_ Abstracts the data from the BaseX data store into a standard set of data structures for use by the Site.
+Launch using `play run` in `api/`
+
+`routes` file defines the API routes.
+
+- Aggregator. Calls BaseX through xquery files (.xq).
+- Application. Individual activities available through the aPI.
+- ConfigApi. Calls the config files (converted from mongoDB config files).
+
+#### Site
+*Purpose:* Displays the data to the end user in Country, Project and other templated data.
+ 
+
+
