@@ -5,6 +5,8 @@ To see any data or code changes you will need to deploy the site
 1. Click on the "Deploy site" button.  
 1. You will be asked for a password.  This is the same as the password used to log into the admin tool
 1. The deploy can take 30 - 40 minutes.  You can check on the status of the deploy via Jenkins [**JA NOTE**: how do I do this?]
+1.  Check GitHUB https://github.com/DFID/aid-platform-site (Automated Commit through build site.sh will show as moments ago)
+1.  Check the map, a project page, a country page, check GPAF 202035, check GB-CHC-1127488-IN restless Development)
 
 ## FAQ's
 ### The site is deployed but I can't see my changes
