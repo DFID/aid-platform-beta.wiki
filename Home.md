@@ -6,6 +6,9 @@
 - [Learning Resources](wiki/Learning)
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
 
+### Protocols
+- [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
+
 ### HALP!
 
 - [Data Problems](wiki/Data-Problems) - what happens when you don't see the data you expect?
