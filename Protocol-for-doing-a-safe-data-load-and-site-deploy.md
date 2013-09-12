@@ -1,0 +1,27 @@
+Out of the interest of safety of  the project and to help prevent problems that could take systems offline you should follow the following protocol when you want to do a new data load.
+
+The dataload should be attempted on your local machine first, steps to do so are as follows
+
+1. Checkout/clone the master branch from Github.
+2. Ensure mongo is running, if not run the single-node.sh from the shell-scripts
+3. In the terminal cd aid-platform-beta/src/platform/
+4. ./sbt run
+5. when that has loaded go to localhost:9000/admin
+6. login
+7. Select the activity sources that you want if they are not already selected
+8. Click on data load and enter the password
+9. You should see in the terminal that the dataload kicks off, you should follow this and ensure there are no issues with it.
+
+After the dataload has been completed, you can test that the data is correct by:
+
+1. Building the Middleman site:
+    - Go to the directory src/platform/site bundle in terminal.
+    - Type the command “bundle exec middleman build” and press enter.
+    - This will then build the entire middleman site, check out the static files created after its finished.
+2. Testing the search functionality:
+    - Go to the directory src/platform in your terminal.
+    - Type the command “./sbt run” and press enter.
+    - You can now do a simple query by doing something like http://localhost:9000/search?query=1
+
+
+If all of these are successful it should now be completely safe to data load and deploy on live.
