@@ -20,6 +20,7 @@
 - [Managing the top 5s](https://github.com/DFID/aid-platform-beta/wiki/Managing-the-top-5s)
 - [Loading new iati data sources](https://github.com/DFID/aid-platform-beta/wiki/Loading-new-data-sources)
 - [Deploying the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site)
+- [List of safe files for data loading](wiki/List-of-safe-files-for-data-load)
 
 ### Jenkins
 - [FAQ's](https://github.com/DFID/aid-platform-beta/wiki/Jenkins-FAQ)
