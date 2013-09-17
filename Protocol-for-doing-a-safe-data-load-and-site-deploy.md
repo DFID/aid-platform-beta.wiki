@@ -15,7 +15,7 @@ The dataload should be attempted on your local machine first, steps to do so are
 After the dataload has been completed, you can test that the data is correct by:
 
 1. Building the Middleman site:
-    - Go to the directory src/platform/site bundle in terminal.
+    - Go to the directory src/platform/site in the terminal.
     - Type the command “bundle exec middleman build” and press enter.
     - This will then build the entire middleman site, check out the static files created after its finished.
 2. Testing the search functionality:
