@@ -8,7 +8,7 @@
 
 ### Protocols
 - [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
-- [Data load/delploy safety protocol](wiki/Protocol-for-doing-a-safe-data-load-and-site-deploy) - This includes some extra steps to ensure that you do a safe data load or deploy.
+- [Data load/deploy safety protocol](wiki/Protocol-for-doing-a-safe-data-load-and-site-deploy) - This includes some extra steps to ensure that you do a safe data load or deploy.
 
 ### HALP!
 
