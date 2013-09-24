@@ -1,0 +1,19 @@
+The new architecture uses three modules:
+- synchroniser - puts all the data in a BaseX repository, synchronised on a regular schedule
+- api - API layer to pull the data from the repository
+- site - site pages
+
+## Steps to build a new page
+
+### Start building the pages API to pull back all the data
+
+`api/app/controllers/PagesAPI.scala` - API method calls defined
+
+`api/app/controllers/PagesData.scala` - defines the data structures to be returned (in JSON) from an API call
+
+### Build the XQuery elements needed
+
+`api/app/conf/xq` - holds XQ queries to extract the data in XML from BaseX
+
+Test XQ code in BaseX client.
+
