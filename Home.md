@@ -7,6 +7,9 @@
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
 - [Definition of Done](wiki/Definition-of-Done) - How to know if something is complete.
 
+### New architecture (BaseX-API-Site)
+- [Using the new architecture to build a new page](wiki/Using-the-new-architecture-to-build-a-new-page)
+
 ### Protocols
 - [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
 - [Data load/deploy safety protocol](wiki/Protocol-for-doing-a-safe-data-load-and-site-deploy) - This includes some extra steps to ensure that you do a safe data load or deploy.
