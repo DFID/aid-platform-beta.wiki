@@ -23,5 +23,14 @@ Test XQ code in BaseX client.
 
 ### Wire up the API call to the site pages
 
+`lib/api/country_api_client.rb` Creates objects referencing the JSON objects. Makes it much easier to wire up the pages. This
+- calls the API
+- creates objects 
+
+
+
+`<pagename>.html.erb` pages call the objects referenced in the 
+
+`config.rb` is now cut down to be much lighter.
 
 
