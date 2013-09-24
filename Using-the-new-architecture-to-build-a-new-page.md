@@ -1,7 +1,7 @@
 The new architecture uses three modules:
-- synchroniser - puts all the data in a BaseX repository, synchronised on a regular schedule
-- api - API layer to pull the data from the repository
-- site - site pages
+- **synchroniser** - puts all the data in a BaseX repository, synchronised on a regular schedule
+- **api** - API layer to pull the data from the repository
+- **site** - site pages
 
 ## Steps to build a new page
 
@@ -16,4 +16,12 @@ The new architecture uses three modules:
 `api/app/conf/xq` - holds XQ queries to extract the data in XML from BaseX
 
 Test XQ code in BaseX client.
+
+### Do any data manipulation needed in the Aggregator.scala
+
+`api/app/controllers/Aggregator.scala`
+
+### Wire up the API call to the site pages
+
+
 
