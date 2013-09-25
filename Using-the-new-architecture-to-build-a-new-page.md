@@ -3,7 +3,7 @@ The new architecture uses three modules:
 - **api** - API layer to pull the data from the repository
 - **site** - site pages
 
-## Steps to build a new page
+## Steps to build a new page - a vertical spike
 
 ### Step 1: Analyse the page you're building
 
@@ -11,13 +11,13 @@ Have a look at the page (both the page.html.erb file and the actual page in DevT
 
 Remember to look at the data needed by the partials - much of this data may come from the project. 
 
-### Step 2: Build the XQuery elements needed to retrieve the data from BaseX
+### Step 2: API: Build the XQuery elements needed to retrieve the data from BaseX
 
 Build and test the XQuery code in BaseX client.
 
 Add the XQ file to the folder `api/app/conf/xq` - this holds all the XQ queries to extract the data in XML from BaseX.
 
-A good example is (insert documents XQ).
+A good example is (DN:insert documents XQ).
 
 `
 (: A query to get all the documents for a projects :)
@@ -54,7 +54,7 @@ return json:serialize(
 
 **Top tip:** retrieve everything at once, don't query each project in turn.
 
-### Step 3: Building the API to pull back all the data
+### Step 3: API: Building the API to pull back all the data
 
 * `api/app/controllers/Aggregator.scala` - add a new method to reference the BaseX call 
 
@@ -73,13 +73,22 @@ cd research/pipeline/synchroniser
 ./sbt run
 `
 
-### Step 4: Wire up the API call to the site pages
+### Step 4: Site: Create API classes turning the JSON into objects to be used in the HTML pages
 
-`lib/api/country_api_client.rb` Creates objects referencing the JSON objects. Makes it much easier to wire up the pages. This
+`lib/api/projects_documents_api_client.rb` 
+
+`lib/api/project_documents_api_client.rb` Create objects referencing the JSON data
+
+(remember needs underscores/all lower case).
+
+Creates objects referencing the JSON objects. Makes it much easier to wire up the pages. This
 - calls the API
 - creates objects 
 
+### Step 5: Site: Modify the page structures to include the data from the API
 
-`<pagename>.html.erb` pages call the objects referenced in the 
+`<pagename>.html.erb` pages call the objects referenced in the API calls in Step 4.
 
-`config.rb` is now cut down to be much lighter.
+### Step 6: Site: Update the Middleman controller `config.rb` 
+
+`config.rb` is now cut down to be much lighter than with the previous architecture.
