@@ -19,13 +19,13 @@ Add the XQ file to the folder `api/app/conf/xq` - this holds all the XQ queries 
 
 A good example is (DN:insert documents XQ).
 
-`
-(: A query to get all the documents for a projects :)
+```xquery
+        (: A query to get all the documents for a projects :)
 
-let $db      := db:open('iati')
-let $allProjectDocuments := for $project in $db//iati-activity[@hierarchy=1]
+        let $db      := db:open('iati')
+        let $allProjectDocuments := for $project in $db//iati-activity[@hierarchy=1]
 
-     let $documents := for $document in $project//document-link
+        let $documents := for $document in $project//document-link
          let $categories := for $theCategory in $document//category
              return <category>{ data($theCategory) }</category>
                 return ( <document>
@@ -46,11 +46,11 @@ let $allProjectDocuments := for $project in $db//iati-activity[@hierarchy=1]
                             <documents>{$documents}</documents>
                           </project> )
 
-return json:serialize(
+        return json:serialize(
             <json arrays="json documents categories participating-org" objects="project document" strings="iatiId title recipient url format category" >
               {$allProjectDocuments}
             </json> )
-`
+```
 
 **Top tip:** retrieve everything at once, don't query each project in turn.
 
@@ -68,10 +68,10 @@ return json:serialize(
 
 **Top tip:** BaseX server is not on until you turn on the synchroniser. You'll see this if you get a `[connectException: Connection refused]` with a `socket.connect()` error.
 
-`
+```
 cd research/pipeline/synchroniser
 ./sbt run
-`
+```
 
 ### Step 4: Site: Create API classes turning the JSON into objects to be used in the HTML pages
 
