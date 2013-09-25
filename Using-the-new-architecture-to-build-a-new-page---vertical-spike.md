@@ -3,11 +3,11 @@ The new architecture uses three modules:
 - **api** - API layer to pull the data from the repository
 - **site** - site pages
 
-## Steps to build a new page - a vertical spike
+## Steps to build a new page
 
 ### Step 1: Analyse the page you're building
 
-Have a look at the page (both the page.html.erb file and the actual page in DevTracker) and note down all the data elements needed.
+Have a look at the page (both the `page.html.erb` file and the actual page in DevTracker) and note down all the data elements needed.
 
 Remember to look at the data needed by the partials - much of this data may come from the project. 
 
@@ -84,6 +84,10 @@ cd research/pipeline/synchroniser
 Creates objects referencing the JSON objects. Makes it much easier to wire up the pages. This
 - calls the API
 - creates objects 
+
+For example for ProjectDocuments then the objects are:
+* `class ProjectDocumentsApiClient`
+* `class Documents`
 
 ### Step 5: Site: Modify the page structures to include the data from the API
 
