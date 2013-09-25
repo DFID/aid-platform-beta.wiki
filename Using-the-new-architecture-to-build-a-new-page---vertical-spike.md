@@ -3,15 +3,16 @@ The new architecture uses three modules:
 - **api** - API layer to pull the data from the repository
 - **site** - site pages
 
-## Steps to build a new page
 
-### Overview of the steps needed
+## Overview of the steps needed
 * Step 1: Analyse the page you're building
 * Step 2: API: Build the XQuery elements needed to retrieve the data from BaseX
 * Step 3: API: Building the API to pull back all the data
 * Step 4: Site: Create API classes turning the JSON into objects to be used in the HTML pages
 * Step 5: Site: Modify the page structures to include the data from the API
 * Step 6: Site: Update the Middleman controller `config.rb` 
+
+## Steps to build a new page
 
 ### Step 1: Analyse the page you're building
 
