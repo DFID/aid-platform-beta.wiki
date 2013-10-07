@@ -2,6 +2,7 @@
 
 - [Overview](wiki/Solution-Overview) - Architecture and what not
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
+- [Installing Neo4J webadmin on your Dev box](wiki/Installing-Neo4J-on-Dev-box) - instructions to set up Neo4J webadmin to interrogate data.
 - [Useful Queries](wiki/Useful-Queries) - Code Snippets that you can run when diagnosing issue with the system or during development of new features
 - [Learning Resources](wiki/Learning)
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
