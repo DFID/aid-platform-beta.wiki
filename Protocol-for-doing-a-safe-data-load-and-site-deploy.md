@@ -1,3 +1,4 @@
+# Step 1: Preparation on your Dev box
 Out of the interest of safety of  the project and to help prevent problems that could take systems offline you should follow the following protocol when you want to do a new data load.
 
 The dataload should be attempted on your local machine first, steps to do so are as follows
@@ -25,3 +26,19 @@ After the dataload has been completed, you can test that the data is correct by:
 
 
 If all of these are successful it should now be completely safe to data load and deploy on live.
+
+# Step 2: Load and Deploy on Live
+Log into the admin on Live.
+
+1. Refresh the activity sources to pick up the latest URLs from the IATI Registry. Activity sources -> refresh sources.
+2. Check that the sources you want are all checked (do a quick review), then *Save*.
+3. Run a *Data Load*. While that is happening, watch the logs using the aipbeta.pem technique.
+4. If there are no error messages or invalid DFID files, *Deploy*. This will run Middleman in site generation mode and will use Jenkins to put the pages into the aid-platform-site on GitHub, then deploying to Live.
+5. When deployed to Live, do some basic checks:
+- check that all the top 5s are showing on the front page
+- check the map on http://devtracker.dfid.gov.uk/location/country/ is showing all the countries you expect.
+- run some searches
+- go to Global Poverty Action Fund page and check the partners are listed
+- go into a GPAF partner page
+
+
