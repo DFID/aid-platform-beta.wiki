@@ -35,10 +35,10 @@ Log into the admin on Live.
 1. Run a *Data Load*. While that is happening, watch the logs using the aipbeta.pem technique.
 1. If there are no error messages or invalid DFID files, *Deploy*. This will run Middleman in site generation mode and will use Jenkins to put the pages into the aid-platform-site on GitHub, then deploying to Live.
 1. When deployed to Live, do some basic checks:
-* check that all the top 5s are showing on the front page
-* check the map on http://devtracker.dfid.gov.uk/location/country/ is showing all the countries you expect.
-* run some searches
-* go to Global Poverty Action Fund page and check the partners are listed
-* go into a GPAF partner page
+    * check that all the top 5s are showing on the front page
+    * check the map on http://devtracker.dfid.gov.uk/location/country/ is showing all the countries you expect.
+    * run some searches
+    * go to Global Poverty Action Fund page and check the partners are listed
+    * go into a GPAF partner page
 
 
