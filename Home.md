@@ -19,6 +19,7 @@
 ### HALP!
 
 - [Data Problems](wiki/Data-Problems) - what happens when you don't see the data you expect?
+- [Tips-of-the-day] (https://github.com/DFID/aid-platform-beta/wiki/Tips-of-the-day) 
 
 ### Admin Tool
 - [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
