@@ -7,3 +7,9 @@ Tips that can save hours. Even a line that makes life easier, please add here.
 You may not find any CSS, but this is a quick way to see search results
 
 ##How to get search working with CSS
+1. Build site (~/aid-platform-beta/src/platform/site$) : bundle exec middleman build
+2. Copy to www : sudo cp -fR ~/aid-platform-beta/src/platform/site/build/* /var/www/
+3. Run admin site on port 9008 (~/aid-platform-beta/src/platform$): ./sbt "run 9008"
+4. Start apache web server : sudo service apache2 start
+
+If web server is configured (default configuration should be ok), you can browse the site using : http://localhost/ (without any port) and also can search in search box as if in live.
