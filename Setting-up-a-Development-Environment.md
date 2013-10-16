@@ -34,7 +34,7 @@ Adds the 10-gen mongo apt catalog and installs mongodb. Also locks the version.
     echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/10gen.list
     sudo apt-get update
     sudo apt-get -y install mongodb-10gen=2.4.3
-    sudo echo "mongodb-10gen hold" | dpkg --set-selections
+    sudo echo "mongodb-10gen hold" | sudo dpkg --set-selections
 
 ### Install Ruby, RBEnv and Bundler
 
