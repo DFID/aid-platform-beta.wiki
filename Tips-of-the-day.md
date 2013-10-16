@@ -13,3 +13,7 @@ You may not find any CSS, but this is a quick way to see search results
 4. Start apache web server : sudo service apache2 start
 
 If web server is configured (default configuration should be ok), you can browse the site using : http://localhost/ (without any port) and also can search in search box as if in live.
+
+##Problems binding to Port 9000?
+Run sudo lsof -i -P | grep "9000"
+And kill any processes already using the port.
