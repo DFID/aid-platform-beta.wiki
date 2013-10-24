@@ -6,7 +6,7 @@ Tips that can save hours. Even a line that makes life easier, please add here.
 
 You may not find any CSS, but this is a quick way to see search results
 
-##How to get search working with CSS
+##How to host under site apache in dev box to see it through the standard URL
 1. Build site (~/aid-platform-beta/src/platform/site$) : bundle exec middleman build
 2. Copy to www : sudo cp -fR ~/aid-platform-beta/src/platform/site/build/* /var/www/
 3. Run admin site on port 9008 (~/aid-platform-beta/src/platform$): ./sbt "run 9008"
