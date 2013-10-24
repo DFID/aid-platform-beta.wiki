@@ -1,7 +1,7 @@
 ##Checking if env fixes have worked
 
 * Pull down a fresh check out – git clone https://github.con/DFID/aid-platform-beta.git
-* Check out branch which holds changes– git pull origin branchName
+* Check out branch which holds changes– git pull origin oSource
 * Ensure changes are there in location
 * Ensure env has variables by running env command.
 * Run middleman – bundle exec middleman
