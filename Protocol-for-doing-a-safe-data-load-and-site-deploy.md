@@ -24,7 +24,9 @@ After the dataload has been completed, you can test that the data is correct by:
     - Type the command “./sbt run” and press enter.
     - You can now do a simple query by doing something like http://localhost:9000/search?query=1
 3. Checking the data in mongo:
-    - 
+    - db.projects.count()
+    - db["funded-projects"].count()
+    - db["other-org-projects"].count()
 
 
 If all of these are successful it should now be completely safe to data load and deploy on live.
