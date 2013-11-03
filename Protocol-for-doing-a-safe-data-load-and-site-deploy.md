@@ -13,6 +13,11 @@ The dataload should be attempted on your local machine first, steps to do so are
 8. Click on data load and enter the password
 9. You should see in the terminal that the dataload kicks off, you should follow this and ensure there are no issues with it. If your terminal has lost some of the history, then go to mongo and do db["dataload-audits"].find().
 
+Things to look for in the log:
+- any validation errors, particularly on DFID files (don't worry too much about other organisations' files, unless they are all failing validation)
+- any java/Scala errors that might indicate problems with some of the source data (usually type conversion errors)
+- and You MUST check that he load has finished by rebuilding the ElasticSearch index properly. Should say "Load process completed" or similar.
+
 After the dataload has been completed, you can test that the data is correct by:
 
 1. Building the Middleman site:
@@ -28,7 +33,6 @@ After the dataload has been completed, you can test that the data is correct by:
     - db["funded-projects"].count()
     - db["other-org-projects"].count()
 
-
 If all of these are successful it should now be completely safe to data load and deploy on live.
 
 # Step 2: Load and Deploy on Live
@@ -36,7 +40,7 @@ Log into the admin on Live.
 
 1. Refresh the activity sources to pick up the latest URLs from the IATI Registry. Activity sources -> refresh sources.
 1. Check that the sources you want are all checked (do a quick review), then *Save*.
-1. Run a *Data Load*. While that is happening, watch the logs using the aipbeta.pem technique.
+1. Run a *Data Load*. While that is happening, watch the logs using the aipbeta.pem technique, or by checking the logs in mongo.
 1. If there are no error messages or invalid DFID files, *Deploy*. This will run Middleman in site generation mode and will use Jenkins to put the pages into the aid-platform-site on GitHub, then deploying to Live.
 1. When deployed to Live, do some basic checks:
     * check that all the top 5s are showing on the front page
