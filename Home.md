@@ -9,6 +9,7 @@
 - [Definition of Done](wiki/Definition-of-Done) - How to know if something is complete.
 
 ### New architecture (BaseX-API-Site)
+- [Setting up the new architecture environment](wiki/Setting-up-the-new-BaseX-architecture)
 - [Using the new architecture to build a new page](wiki/Using-the-new-architecture-to-build-a-new-page)
 
 ### Protocols
