@@ -5,6 +5,8 @@ The new architecture uses three modules:
 
 This page describes the steps to set up a version of the new architecture on a Development machine:
 
+_Note:_ This version is still in the early Alpha stages of development and is remarkably unstable!
+
 ### Clone the environment
 Create a new folder on your machine, call it something like devtracker-new and cd into that directory, then clone the aid-platform-beta repository into that folder
     
@@ -17,7 +19,7 @@ Create a new folder on your machine, call it something like devtracker-new and c
 
     git checkout pipeline-refactor
 
-### Start the synchroniser application
+### Start the Synchroniser application
 
     cd research/pipeline/synchroniser/
     ./sbt run
@@ -39,3 +41,13 @@ You should now be able to query the API directly:
     
     # to get all the countries and their descriptions
     http://localhost:9000/api/countries
+
+### Start the Site application
+In a new Terminal tab, start the Site application by:
+
+    cd research/pipeline/site
+    bundle exec middleman
+    # I found that you may need to run the middleman as sudo - but investigation under way
+
+### Now start developing
+Now that you've got an environment set up with all three applications running, you can start [developing more pages](wiki/Using-the-new-architecture-to-build-a-new-page)...good luck!
