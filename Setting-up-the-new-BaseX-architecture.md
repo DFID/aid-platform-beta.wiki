@@ -26,13 +26,23 @@ Create a new folder on your machine, call it something like devtracker-new and c
 
 This should start the synchroniser app successfully. You should then see the synchroniser app starting to crawl the IATI Registry and bring back data.
 
-_Note:_ It may not start because of a compile error with `java.nio.file`. If that is the case, check your java version (using `java -version`), and upgrade if it is not JDK 1.7 or above.
+_Note 1:_ The JVM may not start because of errors like:
+
+    Invalid maximum heap size: -Xmx4g
+    The specified size exceeds the maximum representable size.
+    Could not create the Java virtual machine.
+
+To solve this, edit the `sbt` file to adjust the value of `-Xmx` to what your system can support. In Ubuntu, you can find your memory sizes using `cat /proc/meminfo`.
+
+_Note 2:_ sbt may not fully compile because of an error with `java.nio.file`. If that is the case, check your java version (using `java -version`), and upgrade if it is not JDK 1.7 or above. See <http://openjdk.java.net/install/> for instructions on updating OpenJDK.
 
 ### Start the API application
 In a new Terminal tab, start the API application by:
 
     cd research/pipeline/api
     ./sbt run
+
+_Note 3:_ You may need to adjust memory settings in sbt - see note 1 above.
 
 You should now be able to query the API directly:
 
@@ -43,7 +53,7 @@ You should now be able to query the API directly:
     http://localhost:9000/api/countries
 
 ### Start the Site application
-In a new Terminal tab, start the Site application by:
+Wait until some of the DFID files have loaded in the Synchroniser, then in a new Terminal tab, start the Site application by:
 
     cd research/pipeline/site
     bundle exec middleman
