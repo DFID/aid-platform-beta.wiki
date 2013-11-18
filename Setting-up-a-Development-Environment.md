@@ -113,7 +113,24 @@ Currently the TileStream server resides on another box and is hard coded into th
 
     # run tilestream with maps folder
     ~/tilestream/index.js start --tiles=/home/<USERNAME>/aid-platform-beta/src/tilestream/ >> ~/logs/tilestream.log 2>&1 &
-     
+
+### Create Admin User
+
+You need to create a admin user so you can log in
+
+    cd ~/aid-platform-beta/scripts
+    ./bcrypt WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE
+    ./createuser dfidadmin 'WHATEVER_BCRYPT_SPAT_OUT'
+    
+Make sure to use the single quotes in the last command to avoid token replacement.
+
+### Generate Deployment Password
+
+You need to generate a deployment password to add to the environment variables
+
+    cd ~/aid-platform-beta/scripts
+    ./bcrypt WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE
+ 
 ### Setup Environment Variables
 
 The application requires a number of system variables to tell it where to store data and deploy the site (optional).  We set that up here.
@@ -122,6 +139,11 @@ The application requires a number of system variables to tell it where to store 
     export DFID_DATA_PATH=~/data/iati-xml
     export DFID_ELASTICSEARCH_PATH=~/data/elasticsearch
     export DFID_STATIC_FILE_PATH=~/www
+    export DFID_DEPLOYMENT_PASSWORD='WHATEVER_BCRYPT_SPAT_OUT'
+    
+    #if using SMTP email
+    export DFID_SMTP_USER='YOUR_EMAIL_USER'
+    export DFID_SMTP_PASSWORD='YOUR_EMAIL_PASSWORD'
     DELIM
     source ~/.bashrc
      
@@ -138,15 +160,7 @@ The alpha accumulated a lot of "reference" data that is useful.  The `migrator` 
     bundle install
     bundle exec ruby api.rb
      
-### Create Admin User
 
-You need to create a admin user so you can log in
-
-    cd ~/aid-platform-beta/scripts
-    ./bcrypt WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE
-    ./createuser dfidadmin 'WHATEVER_BCRYPT_SPAT_OUT'
-    
-Make sure to use the single quotes in the last command to avoid token replacement
 
 ### Run the App
 
