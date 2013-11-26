@@ -8,10 +8,6 @@
 - [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
 - [Definition of Done](wiki/Definition-of-Done) - How to know if something is complete.
 
-### New architecture (BaseX-API-Site)
-- [Setting up the new architecture environment](wiki/Setting-up-the-new-BaseX-architecture)
-- [Using the new architecture to build a new page](wiki/Using-the-new-architecture-to-build-a-new-page)
-
 ### Protocols
 - [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
 - [Reverting a GitHub pull request](http://www.davehking.com/2012/11/24/reverting-a-github-pull-request.html) - Useful guide for when you accidentally merge a pull request. But don't do it in the first place, it's not pretty.
