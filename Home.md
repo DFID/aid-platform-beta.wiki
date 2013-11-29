@@ -10,7 +10,7 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 - [Reverting a GitHub pull request](http://www.davehking.com/2012/11/24/reverting-a-github-pull-request.html) - Useful guide for when you accidentally merge a pull request. But don't do it in the first place, it's not pretty.
 - [Data load/deploy safety protocol](wiki/Protocol-for-doing-a-safe-data-load-and-site-deploy) - This includes some extra steps to ensure that you do a safe data load or deploy.
 - Make commits meaningful: Keep the commit tree tidy and meaningful.  GDS have a a [great style guide for Git](https://github.com/alphagov/styleguides/blob/master/git.md).  Be descriptive - "fixed bugs" is not good enough :)
-- [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow, __New Problem Workflow__
+- [Git Worflow](wiki/Git-workflow) - Nice example of a typical git workflow
 - [Definition of Done](wiki/Definition-of-Done) - How to know if something is complete.
 
 ### Help!
@@ -20,16 +20,16 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 - [Learning Resources](wiki/Learning)
 
 ### Admin Tool
-- [Managing regions](https://github.com/DFID/aid-platform-beta/wiki/Managing-Regions)
-- [Managing countries](https://github.com/DFID/aid-platform-beta/wiki/Managing-Countries)
-- [Managing the top 5s](https://github.com/DFID/aid-platform-beta/wiki/Managing-the-top-5s)
-- [Loading new iati data sources](https://github.com/DFID/aid-platform-beta/wiki/Loading-new-data-sources)
-- [Deploying the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site)
+- [Managing regions](wiki/Managing-Regions)
+- [Managing countries](wiki/Managing-Countries)
+- [Managing the top 5s](wiki/Managing-the-top-5s)
+- [Loading new iati data sources](wiki/Loading-new-data-sources)
+- [Deploying the site](wiki/Deploying-the-site)
 - [List of safe files for data loading](wiki/List-of-safe-files-for-data-load)
 
 ### Pull requests
 We welcome pull requests - please make sure that you have fully documented the change you are proposing and the tests that you have run to ensure the change is robust.
 
 ### Issues and feedback
-Please raise issues on the Issues page here. DFID staff will be able to answer questions but please do bear in mind that we may not have sufficient time to respond quickly.
+Please raise issues on the [Issues](issues) page here. DFID staff will be able to answer questions but please do bear in mind that we may not have sufficient time to respond quickly.
 
