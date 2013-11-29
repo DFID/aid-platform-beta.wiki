@@ -3,7 +3,7 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 ### Development
 - [Overview](wiki/Solution-Overview) - Architectural overview of the aid-platform-beta (Development Tracker) solution.
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
-- [Advanced Apache setup] (https://github.com/DFID/aid-platform-beta/wiki/Tips-of-the-day) 
+- [Advanced Apache setup] (wiki/Advanced-setup-for-Apache) - how to set up search and build on Apache 
 
 ### Protocols
 - [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
