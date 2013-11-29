@@ -100,11 +100,16 @@ Apache sits in front of our stuff when running and this sets it up
     sudo a2enmod proxy
     sudo a2enmod proxy_html
     sudo find /etc/apache2/sites-enabled/ -mindepth 1 -delete
+    
+    # optional security config
+    # we can only provide basic config files for Apache
+    # if you do not have these files, you may want to set up your own apache security config
     sudo cp -fr ~/aid-platform-beta/conf/aid-tracker /etc/apache2/sites-enabled/
     sudo cp -fr ~/aid-platform-beta/conf/httpd.conf /etc/apache2/
     sudo cp -fr ~/aid-platform-beta/conf/security /etc/apache2/conf.d/
     sudo mkdir -p /usr/local/etc/httpd/
     sudo cp -fr ~/aid-platform-beta/conf/users /usr/local/etc/httpd/
+    
     sudo apache2ctl -k restart
      
 ### Run Tilestream __Optional__
