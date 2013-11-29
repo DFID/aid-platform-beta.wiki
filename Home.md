@@ -1,3 +1,5 @@
+Welcome to the DevTracker (aid-platform-beta) repository. 
+
 ### Development
 - [Overview](wiki/Solution-Overview) - Architectural overview of the aid-platform-beta (Development Tracker) solution.
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
@@ -24,4 +26,10 @@
 - [Loading new iati data sources](https://github.com/DFID/aid-platform-beta/wiki/Loading-new-data-sources)
 - [Deploying the site](https://github.com/DFID/aid-platform-beta/wiki/Deploying-the-site)
 - [List of safe files for data loading](wiki/List-of-safe-files-for-data-load)
+
+### Pull requests
+We welcome pull requests - please make sure that you have fully documented the change you are proposing and the tests that you have run to ensure the change is robust.
+
+### Issues and feedback
+Please raise issues on the Issues page here. DFID staff will be able to answer questions but please do bear in mind that we may not have sufficient time to respond quickly.
 
