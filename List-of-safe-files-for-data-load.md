@@ -43,7 +43,7 @@
 
 ### How to select all files for a data load in activity sources
 
-1. Go to https://aipbeta.dfid.gov.uk/admin and login.
+1. Go to the admin and login.
 2. Click on "Activity Sources".
 3. Now click "Refresh sources" and wait for the page to reload.
 4. Bring up your browsers console and copy to code between the square brackets, paste it into the console and press enter [$('input:checkbox').removeAttr('checked');] This will uncheck all of the boxes.
