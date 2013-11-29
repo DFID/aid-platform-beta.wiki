@@ -1,5 +1,5 @@
 ### Development
-- [Overview](wiki/Solution-Overview) - Architecture and what not
+- [Overview](wiki/Solution-Overview) - Architectural overview of the aid-platform-beta (Development Tracker) solution.
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
 
 ### Protocols
