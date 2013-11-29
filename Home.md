@@ -3,6 +3,7 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 ### Development
 - [Overview](wiki/Solution-Overview) - Architectural overview of the aid-platform-beta (Development Tracker) solution.
 - [Setting up an Environment](wiki/Setting-up-a-Development-Environment) - instructions for setting up a production like environment on Ubuntu.   
+- [Advanced Apache setup] (https://github.com/DFID/aid-platform-beta/wiki/Tips-of-the-day) 
 
 ### Protocols
 - [Github pull request protocol](wiki/Protocol-for-doing-a-pull-request) - Steps to follow when doing a Github pull request.
@@ -14,7 +15,6 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 
 ### Help!
 - [Data Problems](wiki/Data-Problems) - what happens when you don't see the data you expect?
-- [Tips-of-the-day] (https://github.com/DFID/aid-platform-beta/wiki/Tips-of-the-day) 
 - [Installing Neo4J webadmin on your Dev box](wiki/Installing-Neo4J-on-Dev-box) - instructions to set up Neo4J webadmin to interrogate data.
 - [Useful Queries](wiki/Useful-Queries) - Code Snippets that you can run when diagnosing issue with the system or during development of new features
 - [Learning Resources](wiki/Learning)
