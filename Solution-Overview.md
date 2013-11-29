@@ -1,6 +1,6 @@
 ## High Level Description
 
-The Dev Tracker platform aims to provide transparent access to 
+The DevTracker platform aims to provide transparent access to 
 
 - UK Aid Spend from Reporting Organisations down to the recipient regions & countries in a visual manner
 - access to all IATI data via the API
@@ -10,16 +10,6 @@ The Dev Tracker platform aims to provide transparent access to
 The currently deployed solution looks roughly like this,
 
 ![As Is](http://farm8.staticflickr.com/7395/9262281696_c36fc5cd5a_c.jpg)
-
-There are some problems with the current solution due to a high level of technical debt.  Some technologies have become less useful as the architecture evolved and are causing performance bottle necks and needless complexity.
-
-There is an ongoing process of architectural refactoring to reduce this debt and complexity by automating as much of the process as possible and reducing the amount of data transformation required.  The new vision looks like this,
-
-![To Be](http://farm4.staticflickr.com/3799/9262283434_bd6281c8f8_c.jpg)
-
-Or from a slightly different point of view,
-
-![To Be](http://farm8.staticflickr.com/7371/9260441601_20f62c68ae_c.jpg)
 
 ## Data Flow
 
@@ -39,34 +29,32 @@ Some basic data flow visualisations
 
 ![As Is](http://farm4.staticflickr.com/3815/9262710324_17e8bd4a94_c.jpg)
 
-### To Be Flow
-
-![To Be](http://farm8.staticflickr.com/7307/9262711004_d57ac19080_c.jpg)
-
-
 ## Architecture layers
 Three key layers to the architecture.
 
-### Synchroniser `research/pipeline/synchroniser`
-**Purpose:** Pulls data from the IATI Registry into the BaseX data store and into Elastic Search. Runs every 2 hours, and can be forced in an emergency. 
-Files with symbols: - = no change x = deleted, green tick updated. 
-Uses akka to enable multi-threading, site view also provides metrics.
+The current architecture contains the following elements:
 
+### Content Management System (CMS) `src/platform/modules/admin`
+The CMS admin is a user friendly approach to defining what IATI XML files should be loaded as well as providing an area to add static descriptions to countries and regions. 
 
-### API `research/pipeline/api`
-**Purpose:** Abstracts the data from the BaseX data store into a standard set of data structures for use by the Site.
-Launch using `play run` in `api/`
+### Loader and Aggregator `src/platform/modules/loader`
+The loader pulls in the IATI XML data and loads it into the data stores of the API and Search.
 
-`routes` file defines the API routes.
+The application uses two data stores:
 
-- Aggregator. Calls BaseX through xquery files (.xq).
-- Application. Individual activities available through the aPI.
-- ConfigApi. Calls the config files (converted from mongoDB config files).
+* Neo4J - this graph database stores all the IATI XML data in nodes that match the IATI XML structure. This is then interrogated by the Aggregator.
+* Mongo - the Aggregator moves data from the Neo4J graph database into a set of Mongo tables that match the key data structures we need for the site, in particular:
+    * db.projects - DFID projects
+    * db.other-org-projects - projects for other UK government departments
+    * db.funded-projects - partner projects (traceability)
 
-### Site `research/pipeline/site`
-**Purpose:** Displays the data to the end user in Country, Project and other templated data.
+### Searcher `src/platform/modules/search`
+Provides faceted, fuzzy searching of loaded IATI data using Elastic Search. This is only available to the Platform and not through the API. The rationale for doing this is that it is very much geared towards the aid-platform format rather than arbitrary API calls. 
 
-Key changes from previous architecture are in `config.rb` which is used to generate the site by Middleman. This calls the templates and passes through data from the API.
+### API
+IATI Data API built against the working draft of the IATI API Standards.
+
+### Site `src/platform/site`
+The aid platform uses a set of Ruby templates to generate a static site that can be hosted on any provider. Data is taken from the Mongo database.
+
  
-
-
