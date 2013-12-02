@@ -141,7 +141,7 @@ You need to generate a deployment password to add to the environment variables
 The application requires a number of system variables to tell it where to store data and deploy the site (optional).  We set that up here.
 
     sudo cat >> ~/.bashrc <<DELIM
-    export DFID_SECRET=your-secret-key
+    export DFID_SECRET='your-secret-key'
     export DFID_DATA_PATH=~/data/iati-xml
     export DFID_ELASTICSEARCH_PATH=~/data/elasticsearch
     export DFID_STATIC_FILE_PATH=~/www
