@@ -134,7 +134,7 @@ Make sure to use the single quotes in the last command to avoid token replacemen
 You need to generate a deployment password to add to the environment variables
 
     cd ~/aid-platform-beta/scripts
-    ./bcrypt WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE
+    ./bcrypt 'WHATEVER_YOU_WANT_THE_PASSWORD_TO_BE'
  
 ### Setup Environment Variables
 
