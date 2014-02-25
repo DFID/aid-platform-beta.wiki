@@ -11,7 +11,7 @@ The first **mandatory** element is "iati-activity" and this element should conta
  * transaction-type
  * value
 
-Following **attributes** (and values) are also **madatory**:
+The list of **mandatory** **attributes** are followings:
 * **role** = "Funding" ("participating-org" element should have the attribute "role" with value "Funding".)
 * **ref** = "GB-1" ("participating-org" element should have the attribute "ref" with value "GB-1" or "GB".)
 * **code** = "IF" ("transaction" element should have the attribute "code" with value "IF".)
