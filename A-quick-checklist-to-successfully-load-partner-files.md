@@ -2,7 +2,6 @@ To load partner data in development tracker, it is expected the files (which are
 
 The first **mandatory** element is "iati-activity" and this element should contain the following child elements:
 
-* description
 * participating-org
 * reporting-org
 * activity-status
@@ -22,5 +21,6 @@ DevTracker will **not** load partner files, if any of the above listed elements 
 Few other elements are also expected but those are optional:
 * recipient-country
 * recipient-region
+* description
 
 Partner activity files may also contain information related to secor, budget, status etc which are important. However this text only describes the primary requirements to load minimum data and show in development tracker.
