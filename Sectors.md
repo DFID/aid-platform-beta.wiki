@@ -83,3 +83,9 @@ This is a sample activity that contains sector and budget information. The aggre
 `{ "_id" : ObjectId("530081d9cfa4c63c4edc14ce"), "projectIatiId" : "GB-1-103989", "sectorName" : "Employment policy and administrative management", "sectorCode" : NumberLong(16020), "sectorBudget" : NumberLong(75000), "date" : "2008-04-01" }`
 
 So this is basically showing project GB-1-103989’s contribution on above mentioned sectors during FY 07/08 and 08/09.
+
+# FAQs
+
+## How the top 5 sectors and corresponding £amounts are shown on the Homepage?
+
+These are the top level sectors and only top five (based on aggregated budget amount) are shown. The aggregation is done based on current financial year, so budget values (for a sector) that do not fall inside the financial year are not considered to produce this £amount.
