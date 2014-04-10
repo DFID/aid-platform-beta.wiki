@@ -1,0 +1,7 @@
+# Sectors
+
+## Background
+
+The top-level sectors that are displayed on the homepage of the Tracker are aggregated from sub-sectors. As an example, by selecting the sector "Disaster" (from the data of FY 13/14), we can see that this headline is made up from Disaster prevention and preparedness (5.11%), Emergency response (91.59%) and reconstruction relief and rehabilitation (3.31%).  If we then look at the next level down on for example, by selecting Emergency response, we can see that it is made up of sub-sectors of Emergency food aid (36.56%), Material relief assistance and services (51.80%) and Relief co-ordination; protection and support service (16.64%).
+
+The headline £figure on the home page is calculated using these projects’ budget for the current financial year and multiplying it by the specified sector %.  So if for example, we select to look at all Disaster projects by the highest budget first, we can see that the UK contribution to CERF (project ID 110686) has a projected project budget in FY of approx. £70m. and that 57.89% of the overall project budget has been identified as being spent on the Emergency food aid sector – so around £40.5m will be used in the aggregated calculation to give the overall headline figure. Please note data (% value etc) in this example has been taken from FY[13/14].
