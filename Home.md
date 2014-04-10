@@ -19,6 +19,7 @@ Welcome to the DevTracker (aid-platform-beta) repository.
 - [Useful Queries](wiki/Useful-Queries) - Code Snippets that you can run when diagnosing issue with the system or during development of new features
 - [Learning Resources](wiki/Learning)
 - [Loading partner files] (wiki/A-quick-checklist-to-successfully-load-partner-files) - what are the mandatory elements and attribute to load a partner file information in development tracker?
+- [Sector data calculation] (/wiki/Sectors)
 
 ### Admin Tool
 - [Managing regions](wiki/Managing-Regions)
