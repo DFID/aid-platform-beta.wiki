@@ -86,6 +86,6 @@ So this is basically showing project GB-1-103989’s contribution on above menti
 
 # FAQs
 
-## How the top 5 sectors and corresponding £amounts are shown on the Homepage?
+## What is 'Top 5 things we do' in the landing page?
 
-These are the top level sectors and only top five (based on aggregated budget amount) are shown. The aggregation is done based on current financial year, so budget values (for a sector) that do not fall inside the financial year are not considered to produce this £amount.
+These are the top level sectors. Only top five (based on aggregated budget amount) are shown. The aggregation is done based on current financial year, so budget values (for a sector) that do not fall inside the financial year are not considered to produce this £amount.
