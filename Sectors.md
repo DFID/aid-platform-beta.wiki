@@ -1,6 +1,4 @@
-# Sectors
-
-## Background
+# Background
 
 The top-level sectors that are displayed on the homepage of the Tracker are aggregated from sub-sectors. As an example, by selecting the sector "Disaster" (from the data of FY 13/14), we can see that this headline is made up from Disaster prevention and preparedness (5.11%), Emergency response (91.59%) and reconstruction relief and rehabilitation (3.31%).  If we then look at the next level down on for example, by selecting Emergency response, we can see that it is made up of sub-sectors of Emergency food aid (36.56%), Material relief assistance and services (51.80%) and Relief co-ordination; protection and support service (16.64%).
 
