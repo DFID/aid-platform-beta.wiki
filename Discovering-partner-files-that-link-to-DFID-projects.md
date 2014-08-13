@@ -12,12 +12,13 @@ Private Sector: http://datastore.iatistandard.org/api/1/access/activity.xml?tran
 
 ### Step 3: Run an XQuery to extract the list of organisations
 
-     'let $orgs:= distinct-values(//reporting-org)
-return
-<reporting-orgs>
-{
-  for $org in $orgs 
-  order by $org  
-  return <org>{$org}</org>
-}
-</reporting-orgs>'
+     let $orgs:= distinct-values(//reporting-org)
+     return
+     <reporting-orgs>
+     {
+       for $org in $orgs 
+       order by $org  
+       return <org>{$org}</org>
+     }
+     </reporting-orgs>
+
