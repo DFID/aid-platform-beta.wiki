@@ -4,9 +4,13 @@ To discover partner files that link to DFID projects, so that we can load the da
 
 ### Step 1: Download data in XML from the [IATI Datastore](http://datastore.iatistandard.org/docs/) using the API:
 
-International NGOs: http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=21&limit=500
+International NGOs ('reporting-org/type="21"'): 
+     
+     http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=21&limit=500
 
-Private Sector: http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=70&limit=500
+Private Sector ('reporting-org/type="70"'): 
+     
+     http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=70&limit=500
 
 ### Step 2: Load these files into BaseX on your local machine
 
