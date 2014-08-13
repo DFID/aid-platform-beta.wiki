@@ -40,4 +40,6 @@ You can also extract the funding projects from an XQuery:
     }
     </funding-projects>
 
+And the results are on a [Funding Projects Gist](https://gist.github.com/johnadamsDFID/6e321a69fcb455536369)
+
 **Step 4:** Test load on a Dev box, review the results
