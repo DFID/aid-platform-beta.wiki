@@ -26,3 +26,18 @@ Private Sector ('reporting-org/type="70"'):
      }
      </reporting-orgs>
 
+Results from 13 August 2014 are in a [Partner Files Gist](https://gist.github.com/johnadamsDFID/791d0081fb7134e0384e).
+
+You can also extract the funding projects from an XQuery:
+
+    let $projs:= distinct-values(//transaction[transaction-type/@code="IF"]/provider-org/@provider-activity-id)
+    return
+    <funding-projects>
+    {
+      for $proj in $projs 
+      order by $proj  
+      return <project>{$proj}</project>
+    }
+    </funding-projects>
+
+**Step 4:** Test load on a Dev box, review the results
