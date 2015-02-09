@@ -8,6 +8,10 @@ International NGOs ('reporting-org/type="21"'):
      
      http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=21&limit=500
 
+Small NGOs ('reporting-org/type="22"'): 
+     
+     http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=22&limit=500
+
 Private Sector ('reporting-org/type="70"'): 
      
      http://datastore.iatistandard.org/api/1/access/activity.xml?transaction_provider-org=GB-1&reporting-org.type=70&limit=500
